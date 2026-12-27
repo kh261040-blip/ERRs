@@ -1,0 +1,5 @@
+body {
+  background-color: #fff4e6;
+  color: #2b2118;
+  font-family: Arial, sans-serif;
+}
